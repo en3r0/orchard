@@ -26,6 +26,11 @@ is missing or empty.
 
 ### Devices
 
+- iPad mini 3 (Wi-Fi): Omarchy A installs to the iPad's own flash and
+  runs from it. The `ibss` route starts it without iPadOS (needs the
+  `usbcore` settings in [the bring-up note](docs/bring-up/j85m.md)); a
+  jailbroken iOS 12.5.5 boot panics, so room for Linux is made another
+  way. Every cold start still needs a computer and DFU mode.
 - Every 32-bit iPhone and iPad (A5, A5X, A6, A6X): a hung system restarts
   the device on its own within 60 s, and power off restarts into iOS
   instead of sitting there. Linux takes over the watchdog m1n1 hands it.
